@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root
+{ 
+    --Green: hsl(75, 94%, 57%);
+    --light-gray: hsl(0, 0%, 20%);
+    --dark-gray: hsl(0, 0%, 12%);
+    --black: hsl(0, 0%, 8%);
+}
+body
+{
+    background-color: var(--black);
+    font-family: "Inter", sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.container
+{
+    background-color: var(--dark-gray);
+    width: 450px;
+    padding: 20px;
+    border-radius: 1rem;
+}
+.container .person-info
+{
+    color: white;
+    text-align: center;
+}
+.container .person-info .imga
+{
+    display: grid;
+    place-content: center;
+    margin: 25px 0;
+}
+.container .person-info img
+{
+    width: 100px;
+    border-radius: 50%;
+}
+.container .person-info h3
+{
+    font-size: 25px;
+    margin-top: 20px;
+    font-weight: 500;
+}
+.container .person-info h4
+{
+    margin: 12px;
+    font-size: 14px;
+    color: var(--Green);
+}
+.container .person-info p
+{
+    margin: 30px 0;
+    font-size: 14px;
+}
+.container .social ul
+{
+    list-style: none;
+    text-align: center;
+    width: 100%;
+}
+.container .social ul li
+{
+    margin: 15px 0;
+    padding: 20px;
+    background-color: var(--light-gray);
+    border-radius: 15px;
+}
+.container .social ul li a
+{
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+.container .social ul li:hover
+{
+    background-color: rgb(40, 38, 38);
+    transform: translateY(-3px);
+    transition: 0.3s;
+}
+.attribution 
+{
+    margin: 15px 0;
+}
+.attribution a
+{
+    margin: 10px;
+    color: rgb(118, 114, 114);
+    text-decoration: none;
+}
